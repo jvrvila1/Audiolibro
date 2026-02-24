@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Audiolibro 🎧</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #1e1e2f, #2c3e50);
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    color: white;
+}
+
+.card {
+    background: rgba(255,255,255,0.07);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    padding: 25px;
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+    box-shadow: 0 0 40px rgba(0,0,0,0.6);
+}
+
+img {
+    width: 200px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 14px;
+    opacity: 0.9;
+    margin-bottom: 20px;
+}
+
+audio {
+    width: 100%;
+    margin-top: 15px;
+    display: none;
+}
+
+.chapter button {
+    width: 100%;
+    margin-top: 8px;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background: #00c6ff;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.chapter a {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 10px;
+    color: #ccc;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<img src="https://drive.google.com/uc?export=view&id=1AW9osLlg5DXAWVoCDgSplniH9_bQVhuS" alt="Portada">
+
+<h1>🎧 Una historia esperando ser escuchada</h1>
+<p>
+Hay viajes que empiezan al pasar una página…  
+y otros al pulsar play.  
+Elige tu capítulo y deja que la historia haga el resto.
+</p>
+
+<audio controls id="audioPlayer"></audio>
+
+<div class="chapter">
+    <button onclick="loadAudio('https://drive.google.com/uc?export=download&id=107QsxW5rElxxOzbuxtutq5sOrp1lA9Cb',1)">Capítulo 1</button>
+    <a href="https://drive.google.com/uc?export=download&id=107QsxW5rElxxOzbuxtutq5sOrp1lA9Cb" download>Descargar Capítulo 1</a>
+
+    <button onclick="loadAudio('https://drive.google.com/uc?export=download&id=1gF5tdu4SpE1DS85HeWPPHBSsHJOubA2p',2)">Capítulo 2</button>
+    <a href="https://drive.google.com/uc?export=download&id=1gF5tdu4SpE1DS85HeWPPHBSsHJOubA2p" download>Descargar Capítulo 2</a>
+
+    <button onclick="loadAudio('https://drive.google.com/uc?export=download&id=15kIOICTHWxdPpt7USpbyHzmeQWQVm0Zc',3)">Capítulo 3</button>
+    <a href="https://drive.google.com/uc?export=download&id=15kIOICTHWxdPpt7USpbyHzmeQWQVm0Zc" download>Descargar Capítulo 3</a>
+
+    <button onclick="loadAudio('https://drive.google.com/uc?export=download&id=1oz2-5w8fOgrUwSQNe33Goh6QYq3NTwTv',4)">Capítulo 4</button>
+    <a href="https://drive.google.com/uc?export=download&id=1oz2-5w8fOgrUwSQNe33Goh6QYq3NTwTv" download>Descargar Capítulo 4</a>
+
+    <button onclick="loadAudio('https://drive.google.com/uc?export=download&id=1KKN2BGLP0Z98lnT-fqe8fTmuWsFUeQ7i',5)">Capítulo 5</button>
+    <a href="https://drive.google.com/uc?export=download&id=1KKN2BGLP0Z98lnT-fqe8fTmuWsFUeQ7i" download>Descargar Capítulo 5</a>
+
+    <button onclick="loadAudio('https://drive.google.com/uc?export=download&id=101-CUOMODvRtRHH-dLdxu4LAeVTjp6NN',6)">Capítulo 6</button>
+    <a href="https://drive.google.com/uc?export=download&id=101-CUOMODvRtRHH-dLdxu4LAeVTjp6NN" download>Descargar Capítulo 6</a>
+
+    <button onclick="loadAudio('https://drive.google.com/uc?export=download&id=1fijaezOU46YevsP68DBkr2CBBE7uWDCw',7)">Capítulo 7</button>
+    <a href="https://drive.google.com/uc?export=download&id=1fijaezOU46YevsP68DBkr2CBBE7uWDCw" download>Descargar Capítulo 7</a>
+
+    <button onclick="loadAudio('https://drive.google.com/uc?export=download&id=1ulZY1tFE0F_qMBJbq3VRWWFlnrlPUC_l',8)">Capítulo 8</button>
+    <a href="https://drive.google.com/uc?export=download&id=1ulZY1tFE0F_qMBJbq3VRWWFlnrlPUC_l" download>Descargar Capítulo 8</a>
+
+    <button onclick="loadAudio('https://drive.google.com/uc?export=download&id=14oRtKDXJ_EyvTc3HyDkYv0B9wSs8Iw-8',9)">Capítulo 9</button>
+    <a href="https://drive.google.com/uc?export=download&id=14oRtKDXJ_EyvTc3HyDkYv0B9wSs8Iw-8" download>Descargar Capítulo 9</a>
+
+    <button onclick="loadAudio('https://drive.google.com/uc?export=download&id=1pfT0ZeRT19m78TWBUFuZuor1CUsHRXeq',10)">Capítulo 10</button>
+    <a href="https://drive.google.com/uc?export=download&id=1pfT0ZeRT19m78TWBUFuZuor1CUsHRXeq" download>Descargar Capítulo 10</a>
+</div>
+
+</div>
+
+<script>
+const audio = document.getElementById("audioPlayer");
+
+function loadAudio(src, chapter) {
+    audio.style.display = "block";
+    audio.src = src;
+    audio.play();
+
+    const savedTime = localStorage.getItem("chapter-" + chapter);
+    if (savedTime) {
+        audio.currentTime = savedTime;
+    }
+
+    audio.ontimeupdate = function() {
+        localStorage.setItem("chapter-" + chapter, audio.currentTime);
+    };
+}
+</script>
+
+</body>
+</html>
